@@ -148,10 +148,10 @@ JavaScript                7 repos             ██░░░░░░░░░�
 Markdown                  6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.74%
 Rust                      6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.74%
 Kotlin                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.25%
-Shell                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.12%
 PHP                       1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.12%
-Python                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.12%
 HTML                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.12%
+Shell                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.12%
+Python                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.12%
 ```
 
 **💬 Languages & Tools**
@@ -177,7 +177,7 @@ HTML                      1 repo              ░░░░░░░░░░░�
 
 
 
-⏳ *Last updated on Mon, 30 Nov 2026 09:37:41 CET*
+⏳ *Last updated on Tue, 01 Dec 2026 17:19:04 CET*
 <!--END_SECTION:fun-facts-->
 
 <br>
